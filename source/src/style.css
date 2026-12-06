@@ -69,6 +69,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Readex',syst
 .contact{margin-top:56px;border-top:3px solid var(--ink);padding:34px 0 30px}
 .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .addr p{margin:0;font-size:16px;line-height:1.85}
+.lbl{text-align:right}
 .addr .lbl{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
 .tel{margin:0;font-size:clamp(26px,3.6vw,34px);font-weight:600;line-height:1.4;letter-spacing:.01em}
 .tel .lat{font-variant-numeric:tabular-nums}
