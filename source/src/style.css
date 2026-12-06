@@ -95,6 +95,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Readex',syst
   .week{grid-template-columns:repeat(2,1fr)}
   .day{padding:13px 8px}
   .day .t{font-size:13px}
+  .day:last-child{grid-column:1/-1;border-left:0}
 }
 @media (prefers-reduced-motion:no-preference){
   .letterhead{animation:rise .7s ease-out both}
